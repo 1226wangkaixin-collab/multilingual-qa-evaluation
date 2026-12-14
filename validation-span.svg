@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="250" viewBox="0 0 780 250" role="img" aria-labelledby="title">
+<title id="title">Answer extraction on the validation split</title>
+<rect width="780" height="250" rx="16" fill="#faf7ff"/>
+<g font-family="system-ui,sans-serif" fill="#241b38">
+<text x="26" y="39" font-size="24" font-weight="700">Answer extraction on the validation split</text>
+<text x="26" y="65" font-size="14" fill="#504561">1,155 examples · separate from answerability macro-F1</text>
+<text x="26" y="107" font-size="14">BIO — exact match</text><rect x="260" y="93" width="67.3" height="15" rx="4" fill="#63449a"/><text x="560" y="107" font-size="14">0.236</text>
+<text x="26" y="142" font-size="14">Integrated QA — exact match</text><rect x="260" y="128" width="164.2" height="15" rx="4" fill="#63449a"/><text x="560" y="142" font-size="14">0.576</text>
+<text x="26" y="177" font-size="14">BIO — token F1</text><rect x="260" y="163" width="85.5" height="15" rx="4" fill="#63449a"/><text x="560" y="177" font-size="14">0.300</text>
+<text x="26" y="212" font-size="14">Integrated QA — token F1</text><rect x="260" y="198" width="190.1" height="15" rx="4" fill="#63449a"/><text x="560" y="212" font-size="14">0.667</text>
+</g></svg>
